@@ -15,8 +15,8 @@ If you download a second time and the file already exists locally on your comput
 ## Task 2: Upload to MarkUs
 
 1. Log in here: https://markus.teach.cs.toronto.edu/markus/ (Tip: Control/Command-click to open it in a new tab so you can still see these instructions.)
-2. Choose your course. (For example: `CJH332-2026-01`)
-3. Click the assessment for your submission. (For example: `tutorial1`)
+2. Choose your course. (For example: `CJH332H1 S LEC0101`)
+3. Click the assessment for your submission. (For example: `CJH332 Tutorial 1`)
 4. Click the `Submissions` tab.
 5. Click button `Submit File` on the bottom right.
 6. Click button `Choose Files`. (Rename the filename (with the extension), if needed, to match the required file's name.)
