@@ -1,5 +1,3 @@
-# MarkUs Guide
-
 Each week, you will submit notebooks from JupyterHub to MarkUs for grading.
 
 ## Step 1: Download this notebook
@@ -22,8 +20,13 @@ If you download a second time and the file already exists locally on your comput
 4. Click the `Submissions` tab.
 5. Click button `Submit File` on the bottom right.
 6. Click button `Choose Files`. (Rename the filename (with the extensions), if needed, to match the Required files name.)
-    <center><img src='Required_files.png' width="300"></center>
+
+<img src='https://github.com/UofT-ArtSci-TeachingLearning/CJH332-202601/blob/main/Guide/Required_files.png' width="434">
+
 7. Select the file that you wish to submit, then click `Save`.
+
+<img src='https://github.com/UofT-ArtSci-TeachingLearning/CJH332-202601/blob/main/Guide/Success.png' width="359">
+
 
 ## Task 3: Run the automated tests
 
