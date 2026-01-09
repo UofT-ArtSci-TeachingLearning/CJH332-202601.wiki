@@ -10,7 +10,7 @@ Each week, you will submit notebooks from JupyterHub to MarkUs for grading.
 If you download a second time and the file already exists locally on your computer, you'll get a new file with a number appended. (For example: `CJH332_tutorial1-1.ipynb` is used the second time you download, then `CJH332_tutorial1-2.ipynb`, and so on.) Before you submit, you need to:
 
 1. Delete the old notebook download.
-2. Rename your most current download without the appended number. (For example: Change "tutorial1-1.ipynb" to "tutorial1.ipynb".
+2. Rename your most current download without the appended number. (For example: Change `CJH332_tutorial1-1.ipynb` to `CJH332_tutorial1.ipynb`.
 
 ## Task 2: Upload to MarkUs
 
