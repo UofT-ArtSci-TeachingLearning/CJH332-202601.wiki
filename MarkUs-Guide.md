@@ -1,7 +1,7 @@
 Each week, you will submit notebooks from JupyterHub to MarkUs for grading.
 
 ## Task 1: Download this notebook
-1. Download this Jupyter notebook file to your computer: `File —> Download as —> Notebook (.ipynb)`.
+1. Download this Jupyter Notebook file to your computer: `File —> Download as —> Notebook (.ipynb)`.
 
 <img src="https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/download.png" width = "544">
 
