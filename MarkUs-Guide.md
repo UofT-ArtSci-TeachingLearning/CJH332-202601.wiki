@@ -20,10 +20,7 @@ If you download a second time and the file already exists locally on your comput
 4. Click the `Submissions` tab.
 5. Click button `Submit File` on the bottom right.
 6. Click button `Choose Files`. (Rename the filename (with the extension), if needed, to match the required file's name.)
-
-<img src='https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Required_files.png' width="434">
-
-7. Select the file that you wish to submit, then click `Save`.
+7. Select the file that you wish to submit, then click `Save`. If successful, you should see a message similar to below:
 
 <img src='https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Success.png' width="359">
 
