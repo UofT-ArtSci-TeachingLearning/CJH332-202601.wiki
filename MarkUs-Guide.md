@@ -19,7 +19,7 @@ If you download a second time and the file already exists locally on your comput
 3. Click the assessment for your submission. (For example: `tutorial1`)
 4. Click the `Submissions` tab.
 5. Click button `Submit File` on the bottom right.
-6. Click button `Choose Files`. (Rename the filename (with the extensions), if needed, to match the required files name.)
+6. Click button `Choose Files`. (Rename the filename (with the extensions), if needed, to match the required file's name.)
 
 <img src='https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Required_files.png' width="434">
 
