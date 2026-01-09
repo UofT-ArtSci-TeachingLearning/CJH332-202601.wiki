@@ -34,4 +34,4 @@ Once you have uploaded your submission to MarkUs, there are automated tests that
 
 1. Click the `Automated Testing` tab.
 2. Click button `Run tests` and wait several seconds while the test is run.
-3. Reload the webpage. Hopefully you see a result. If not, and you can't figure it out, ask for help!
+3. If you don't see the test results, reload the webpage.
