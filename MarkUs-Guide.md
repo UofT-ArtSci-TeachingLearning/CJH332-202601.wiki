@@ -3,7 +3,7 @@ Each week, you will submit notebooks from JupyterHub to MarkUs for grading.
 ## Task 1: Download this notebook
 1. Download this Jupyter Notebook file to your computer: `File —> Download as —> Notebook (.ipynb)`.
 
-<img src="https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/download.png" width = "544">
+<img src="https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Images/download.png" width = "544">
 
 ### WARNING: if you download twice, you need to rename the file
 
@@ -22,7 +22,7 @@ If you download a second time and the file already exists locally on your comput
 6. Click button `Choose Files`. (Rename the filename (with the extension), if needed, to match the required file's name.)
 7. Select the file that you wish to submit, then click `Save`. If successful, you should see a message similar to below:
 
-<img src='https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Success.png' width="359">
+<img src='https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Images/Success.png' width="359">
 
 
 ## Task 3: Run the automated tests
